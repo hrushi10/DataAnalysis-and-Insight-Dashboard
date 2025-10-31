@@ -1,0 +1,37 @@
+CREATE DATABASE  FinancialData;
+use FinancialData;
+
+
+CREATE TABLE Customers (customer_id int AUTO_INCREMENT, name varchar(255), dob date, ssn_hash char(64), signup_date date, region varchar(255), PRIMARY KEY (customer_id));
+
+CREATE TABLE Transactions (transaction_id int AUTO_INCREMENT, customer_id int , amount decimal(12,2), transaction_date date, transaction_type varchar(255), status varchar(255), PRIMARY KEY (transaction_id), FOREIGN KEY (customer_id) REFERENCES Customers(customer_id));
+
+CREATE TABLE Accounts (account_id int AUTO_INCREMENT, customer_id int, account_type varchar(255), balance decimal(12,2), open_date date, close_date date, PRIMARY KEY (account_id), FOREIGN KEY (customer_id) REFERENCES Customers(customer_id)) ;
+
+CREATE TABLE Alerts (alert_id int AUTO_INCREMENT, transaction_id int, alert_type varchar(255), severity varchar(255), resolved_status boolean, PRIMARY KEY(alert_id), FOREIGN KEY (transaction_id) REFERENCES Transactions(transaction_id));
+
+
+ALTER TABLE Accounts MODIFY close_date DATE NULL;
+
+LOAD DATA INFILE '** Replace with your path to MySQL**\\MySQL\\MySQL Server 8.0\\Uploads\\Alerts.csv' 
+INTO TABLE Alerts
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS
+(alert_id, transaction_id, alert_type, severity, resolved_status);
+
+
+LOAD DATA INFILE '** Replace with your path to MySQL**\\MySQL\\MySQL Server 8.0\\Uploads\\transactions_quality_test.csv' 
+IGNORE
+INTO TABLE Transactions
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+IGNORE 1 ROWS
+(transaction_id, customer_id, amount, transaction_type, transaction_date, status);
+
+SELECT transaction_id, transactions.customer_id, amount, transaction_type, transaction_date, region
+FROM transactions
+inner join customers ON transactions.customer_id = customers.customer_id
+WHERE transaction_date >= '2025-01-01';

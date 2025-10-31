@@ -1,0 +1,81 @@
+alert_id,transaction_id,alert_type,severity,resolved_status
+1,522,Unusual Deposit Pattern,High,1
+2,738,Large Deposit,Low,1
+3,741,High Value Withdrawal,Medium,0
+4,661,Multiple Rapid Withdrawals,Medium,0
+5,412,Suspicious Transfer,Medium,0
+6,679,Large Deposit,Medium,1
+7,627,Unusual Deposit Pattern,High,1
+8,514,Large Deposit,Low,1
+9,860,Unusual Deposit Pattern,High,1
+10,137,Large Deposit,Low,0
+11,812,Suspicious Transfer,Low,0
+12,77,Multiple Rapid Withdrawals,High,1
+13,637,Multiple Rapid Withdrawals,Low,1
+14,974,Unusual Deposit Pattern,Medium,1
+15,939,Large Deposit,High,0
+16,900,High Value Withdrawal,High,1
+17,281,Unusual Deposit Pattern,High,0
+18,884,Multiple Rapid Withdrawals,Low,0
+19,762,Unusual Deposit Pattern,Medium,0
+20,320,Suspicious Transfer,Low,0
+21,550,Multiple Rapid Withdrawals,Low,0
+22,175,High Value Withdrawal,Medium,1
+23,372,High Value Withdrawal,Medium,0
+24,528,Suspicious Transfer,Medium,0
+25,211,High Value Withdrawal,High,1
+26,236,Large Deposit,Medium,0
+27,102,High Value Withdrawal,High,1
+28,987,Large Deposit,Medium,0
+29,903,Multiple Rapid Withdrawals,High,1
+30,948,High Value Withdrawal,High,0
+31,347,Multiple Rapid Withdrawals,Low,1
+32,140,Large Deposit,Low,1
+33,622,Suspicious Transfer,Low,0
+34,500,Large Deposit,Low,0
+35,371,High Value Withdrawal,High,0
+36,199,High Value Withdrawal,Low,1
+37,688,High Value Withdrawal,Medium,0
+38,585,Multiple Rapid Withdrawals,High,1
+39,902,High Value Withdrawal,Medium,0
+40,60,Unusual Deposit Pattern,Medium,1
+41,329,Unusual Deposit Pattern,High,1
+42,97,High Value Withdrawal,Low,0
+43,313,Multiple Rapid Withdrawals,High,0
+44,975,Suspicious Transfer,Medium,0
+45,300,Suspicious Transfer,Low,0
+46,278,High Value Withdrawal,High,1
+47,925,Multiple Rapid Withdrawals,Medium,0
+48,602,High Value Withdrawal,Medium,1
+49,440,Multiple Rapid Withdrawals,High,0
+50,838,High Value Withdrawal,Medium,0
+51,571,Large Deposit,Low,0
+52,880,Unusual Deposit Pattern,Medium,1
+53,262,Large Deposit,High,0
+54,579,Multiple Rapid Withdrawals,Medium,0
+55,24,High Value Withdrawal,Medium,0
+56,31,Large Deposit,Low,0
+57,618,Unusual Deposit Pattern,Medium,1
+58,11,High Value Withdrawal,Medium,0
+59,222,Large Deposit,High,0
+60,821,Unusual Deposit Pattern,Medium,1
+61,297,High Value Withdrawal,High,1
+62,55,Multiple Rapid Withdrawals,Medium,0
+63,543,Large Deposit,Low,1
+64,210,Suspicious Transfer,Low,1
+65,605,Large Deposit,High,0
+66,693,Unusual Deposit Pattern,Low,0
+67,663,Suspicious Transfer,Medium,0
+68,867,Large Deposit,Low,1
+69,71,Unusual Deposit Pattern,High,1
+70,544,High Value Withdrawal,Medium,1
+71,108,Large Deposit,Medium,0
+72,494,Large Deposit,Low,1
+73,591,High Value Withdrawal,Low,0
+74,742,Multiple Rapid Withdrawals,High,1
+75,293,Suspicious Transfer,Medium,0
+76,290,Suspicious Transfer,Medium,0
+77,653,Large Deposit,Low,1
+78,40,Suspicious Transfer,Medium,0
+79,590,Suspicious Transfer,Medium,1
+80,308,Suspicious Transfer,High,0
